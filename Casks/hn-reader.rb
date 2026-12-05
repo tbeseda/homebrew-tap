@@ -19,6 +19,8 @@ cask "hn-reader" do
 
   zap trash: [
     "~/Library/Application Support/HNReader",
+    "~/Library/Caches/com.tbeseda.HNReader",
+    "~/Library/HTTPStorages/com.tbeseda.HNReader",
     "~/Library/Preferences/com.tbeseda.HNReader.plist",
   ]
 end
