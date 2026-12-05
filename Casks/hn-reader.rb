@@ -1,13 +1,13 @@
 cask "hn-reader" do
-  version "0.6.1"
-  sha256 "73e1454da8cd79ff1a0f7c061c7f285e132975540fe745529787b9432d4b8191"
+  version "1.0.0"
+  sha256 "b1b051afdd6776ab80a3f1527562e99af6f9a50d88772d7b6ca529fd8ee5d640"
 
   url "https://github.com/tbeseda/hnr-swiftui/releases/download/v#{version}/HNReader.zip"
   name "HN Reader"
   desc "Hacker News story reader with unread tracking"
   homepage "https://github.com/tbeseda/hnr-swiftui"
 
-  depends_on macos: :tahoe
+  depends_on macos: :golden_gate
 
   app "HNReader.app"
 
